@@ -1,0 +1,12 @@
+{
+  "$schema": "../dynamic-compose-schema.json",
+  "schemaVersion": 2,
+  "services": [
+    {
+      "name": "openscad-customizer",
+      "image": "ghcr.io/cori/openscad-customizer:sha-11281fd",
+      "isMain": true,
+      "internalPort": "80"
+    }
+  ]
+}
