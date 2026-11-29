@@ -12,7 +12,7 @@
   "description": "OpenSCAD Customizer renders OpenSCAD models from public GitHub repositories directly in the browser with OpenSCAD compiled to WebAssembly. It reads customizer parameters from a .scad file, presents them as sliders, dropdowns and text fields, and lets users download the generated model without installing OpenSCAD or running a backend model service. No accounts, API keys or model uploads are required. Public repositories only. The packaged image is built from cori's Docker-enabled fork of NickLD/openscad-customizer. Upstream is licensed GPL-2.0-or-later.",
   "tipi_version": 1,
   "min_tipi_version": "4.5.0",
-  "version": "sha-11281fd",
+  "version": "sha-14193bb",
   "source": "https://github.com/cori/openscad-customizer",
   "website": "https://openscad.app",
   "logo": "metadata/logo.jpg",
@@ -21,7 +21,7 @@
     "amd64"
   ],
   "created_at": 1795981335483,
-  "updated_at": 1795981335483,
+  "updated_at": 1795988746478,
   "dynamic_config": true,
   "form_fields": []
 }
