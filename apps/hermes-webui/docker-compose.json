@@ -3,7 +3,7 @@
   "services": [
     {
       "name": "hermes-webui",
-      "image": "ghcr.io/cori/hermes-webui:sha-a7223e1",
+      "image": "ghcr.io/cori/hermes-webui:sha-85d6d86",
       "isMain": true,
       "internalPort": "8787",
       "environment": [
